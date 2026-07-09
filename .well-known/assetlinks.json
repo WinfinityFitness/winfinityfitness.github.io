@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.winfinityfitness.twa",
+    "sha256_cert_fingerprints": [
+      "0B:B5:D0:4B:B2:14:9D:4F:AD:C9:03:49:6C:CE:14:C7:3B:3C:5C:85:5F:D2:F4:EE:12:B3:DF:D2:DE:B6:2F:05"
+    ]
+  }
+}]
